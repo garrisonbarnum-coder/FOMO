@@ -1,14 +1,59 @@
 {
-  "updatedAt":"2026-11-28T20:01:01.188484+00:00",
+  "updatedAt":"2026-11-29T01:11:26.647314+00:00",
   "pairs":{
-    "0x76753b46c80c3c884Ad064C169D1B32E30A3Adb9":{
-      "liquidityUsd":29096.15,
-      "priceUsd":6.078e-05,
-      "volume24h":211820.3,
-      "buys1h":1020,
-      "sells1h":699,
-      "opportunityScore":86,
-      "priceChange1h":1194.0,
+    "CA2YSRWEPKT4ZYztwETe28fEoJLzTBefu1vFuQezaGDn":{
+      "liquidityUsd":115584.93,
+      "priceUsd":0.002454,
+      "volume24h":1440588.33,
+      "buys1h":12374,
+      "sells1h":7543,
+      "opportunityScore":94,
+      "priceChange1h":43.98,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":true,
+      "aboutToDrop":false
+    },
+    "Csb3UFF4D8EwyGWDZHpLBRHGwMrjhhYb8MNi6CVv9wJK":{
+      "liquidityUsd":51376.03,
+      "priceUsd":0.0005406,
+      "volume24h":388078.53,
+      "buys1h":9152,
+      "sells1h":3216,
+      "opportunityScore":92,
+      "priceChange1h":1435.0,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":true,
+      "aboutToDrop":false
+    },
+    "0x386ca4f382f12E5A97CE168b8D2be6c751dC3F79":{
+      "liquidityUsd":58394.02,
+      "priceUsd":0.007525,
+      "volume24h":879758.48,
+      "buys1h":667,
+      "sells1h":329,
+      "opportunityScore":90,
+      "priceChange1h":54.78,
+      "riskScore":8,
+      "tradeSignal":"WAIT",
+      "securityStatus":"CAUTION",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":true,
+      "aboutToDrop":false
+    },
+    "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9":{
+      "liquidityUsd":49207.43,
+      "priceUsd":0.0004275,
+      "volume24h":1306520.11,
+      "buys1h":10519,
+      "sells1h":7722,
+      "opportunityScore":89,
+      "priceChange1h":119.0,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -16,179 +61,74 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "FZsPseBWGkQemi36frSk6iyQKS56sqfK8jDdsb9yxAZ2":{
-      "liquidityUsd":40838.35,
-      "priceUsd":0.000315,
-      "volume24h":760218.71,
-      "buys1h":4697,
-      "sells1h":3700,
-      "opportunityScore":84,
-      "priceChange1h":113.0,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "A8vVofMcT1i5sZwFo1TfJuRi7cvavopV7Kb4iEvCgyZv":{
-      "liquidityUsd":21181.73,
-      "priceUsd":6.755e-05,
-      "volume24h":560566.72,
-      "buys1h":3956,
-      "sells1h":3143,
+    "DwC1CJhoh1YLrL6KnLRXh5AvWWQZJDzsmZ54qxLuwJPy":{
+      "liquidityUsd":0.0,
+      "priceUsd":2.934e-05,
+      "volume24h":21260.19,
+      "buys1h":211,
+      "sells1h":98,
       "opportunityScore":78,
-      "priceChange1h":129.0,
-      "riskScore":null,
+      "priceChange1h":1253.0,
+      "riskScore":0,
       "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
+      "securityStatus":"VERIFIED",
       "securityGate":"BLOCKED",
-      "aboutToMove":false,
+      "aboutToMove":true,
       "aboutToDrop":false
     },
-    "0x73a793f1dd47bab69b57794f05e38ac86ab26c3a4c5c1a68445ff1013f903e6a":{
-      "liquidityUsd":8245.81,
-      "priceUsd":1.121e-05,
-      "volume24h":29787.25,
-      "buys1h":164,
-      "sells1h":87,
+    "0xfc4e781a29b187bc7db9a5518dd15ae3db290e80b535e6357ab1694573e03655":{
+      "liquidityUsd":7244.95,
+      "priceUsd":9.252e-06,
+      "volume24h":10686.35,
+      "buys1h":161,
+      "sells1h":85,
       "opportunityScore":78,
-      "priceChange1h":78.87,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":true,
-      "aboutToDrop":false
-    },
-    "0x4318b1b987ae7b08435720d58e29766d2ace197be93c80089cab851d5d29d1b8":{
-      "liquidityUsd":7706.03,
-      "priceUsd":1.013e-05,
-      "volume24h":8344.94,
-      "buys1h":90,
-      "sells1h":35,
-      "opportunityScore":78,
-      "priceChange1h":259.0,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":true,
-      "aboutToDrop":false
-    },
-    "G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7":{
-      "liquidityUsd":60545.76,
-      "priceUsd":0.0006728,
-      "volume24h":2453804.69,
-      "buys1h":6501,
-      "sells1h":4741,
-      "opportunityScore":77,
-      "priceChange1h":5.0,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":true,
-      "aboutToDrop":false
-    },
-    "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA":{
-      "liquidityUsd":77650.44,
-      "priceUsd":0.0003017,
-      "volume24h":1732015.28,
-      "buys1h":1088,
-      "sells1h":891,
-      "opportunityScore":77,
-      "priceChange1h":27.88,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1":{
-      "liquidityUsd":112271.65,
-      "priceUsd":0.001214,
-      "volume24h":5666208.3,
-      "buys1h":1138,
-      "sells1h":1065,
-      "opportunityScore":72,
-      "priceChange1h":-16.46,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":true,
-      "aboutToDrop":false
-    },
-    "0xD62C49b10Eb24723DaC1E16bBF19651C6E87Fc47":{
-      "liquidityUsd":43584.28,
-      "priceUsd":0.0001763,
-      "volume24h":333233.23,
-      "buys1h":136,
-      "sells1h":125,
-      "opportunityScore":72,
-      "priceChange1h":95.08,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "0x10f475ad0601aa88747e2a29f4c51fdb11b494cfa061131a0c57d9aa4b56e4b1":{
-      "liquidityUsd":7363.91,
-      "priceUsd":9.468e-06,
-      "volume24h":31419.73,
-      "buys1h":337,
-      "sells1h":211,
-      "opportunityScore":72,
       "priceChange1h":199.0,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
       "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "FjQpf6k75geWfhZfe2ivnB3ygXN97HAxECanxN9WEmWb":{
-      "liquidityUsd":0.0,
-      "priceUsd":1.404e-05,
-      "volume24h":134189.66,
-      "buys1h":44,
-      "sells1h":31,
-      "opportunityScore":71,
-      "priceChange1h":13.81,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "G8YVSk7JZvjhLFNqwmyjfBFPZvN5vgYNUarvKEXwX8H1":{
-      "liquidityUsd":0.0,
-      "priceUsd":8.721e-06,
-      "volume24h":41361.15,
-      "buys1h":123,
-      "sells1h":29,
-      "opportunityScore":71,
-      "priceChange1h":43.56,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
       "aboutToMove":true,
       "aboutToDrop":false
     },
-    "4AGZMs4mwDP6cqLxyU5V4AiUcCknDsEHK7DtD1MRVFhW":{
+    "0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e":{
+      "liquidityUsd":140008.62,
+      "priceUsd":0.001352,
+      "volume24h":2604733.2,
+      "buys1h":229,
+      "sells1h":180,
+      "opportunityScore":74,
+      "priceChange1h":-17.78,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "714TzV8N3ABrcsRoAZFBbPdw4Pv2JgNS72htv748nHf2":{
       "liquidityUsd":0.0,
-      "priceUsd":2.629e-06,
-      "volume24h":88401.23,
-      "buys1h":1726,
-      "sells1h":1209,
-      "opportunityScore":66,
-      "priceChange1h":27.41,
+      "priceUsd":2.851e-05,
+      "volume24h":73148.79,
+      "buys1h":575,
+      "sells1h":395,
+      "opportunityScore":72,
+      "priceChange1h":520.0,
+      "riskScore":0,
+      "tradeSignal":"WAIT",
+      "securityStatus":"VERIFIED",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "GQtAXTw1PUgo9gQfvhwZvYXwR1tKufp3yVceNCuJZXDL":{
+      "liquidityUsd":0.0,
+      "priceUsd":1.538e-05,
+      "volume24h":62851.28,
+      "buys1h":985,
+      "sells1h":706,
+      "opportunityScore":72,
+      "priceChange1h":512.0,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -197,13 +137,58 @@
       "aboutToDrop":false
     },
     "EhPzeSdXTyMvWZ1iy5NT3LrNjY1xbC1KGqSpL1kqNYiv":{
-      "liquidityUsd":285232.94,
-      "priceUsd":0.01278,
-      "volume24h":2064215.71,
-      "buys1h":99,
-      "sells1h":96,
+      "liquidityUsd":280646.77,
+      "priceUsd":0.0124,
+      "volume24h":2169129.82,
+      "buys1h":143,
+      "sells1h":139,
       "opportunityScore":65,
-      "priceChange1h":-1.54,
+      "priceChange1h":-2.46,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "0x6fb1cdc45056935d11a6d1e308d001a7ca4f6813544dcc40d0ecea7c3e30a31f":{
+      "liquidityUsd":17599.97,
+      "priceUsd":3.88e-05,
+      "volume24h":23969.49,
+      "buys1h":250,
+      "sells1h":235,
+      "opportunityScore":65,
+      "priceChange1h":1128.0,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "88T4NHVEEieMQ4LFxa2Juew2VcnBkzyDueFgsfrR2VLG":{
+      "liquidityUsd":19666.05,
+      "priceUsd":7.013e-05,
+      "volume24h":1090250.14,
+      "buys1h":96,
+      "sells1h":114,
+      "opportunityScore":59,
+      "priceChange1h":14.38,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "HFVPB5T7LZnSxocPrijaJwxPaws7c7VJUorWNLorGreb":{
+      "liquidityUsd":32617.72,
+      "priceUsd":9869.26,
+      "volume24h":603930.87,
+      "buys1h":278,
+      "sells1h":209,
+      "opportunityScore":57,
+      "priceChange1h":4.2,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -212,13 +197,13 @@
       "aboutToDrop":false
     },
     "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY":{
-      "liquidityUsd":19214.38,
-      "priceUsd":8.154e-05,
-      "volume24h":39189.72,
-      "buys1h":715,
-      "sells1h":663,
-      "opportunityScore":65,
-      "priceChange1h":176.0,
+      "liquidityUsd":18392.5,
+      "priceUsd":7.451e-05,
+      "volume24h":241786.75,
+      "buys1h":132,
+      "sells1h":88,
+      "opportunityScore":56,
+      "priceChange1h":-17.67,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -226,14 +211,14 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "0xd04f6ed17d85b4ae5daf1eab63f44c5504e00998f860e7f2abc81cfdb8b6da6c":{
-      "liquidityUsd":11241.3,
-      "priceUsd":1.823e-05,
-      "volume24h":107963.12,
-      "buys1h":77,
-      "sells1h":61,
-      "opportunityScore":64,
-      "priceChange1h":9.57,
+    "Fs9Ti6uZtH2iN444n384H4ipt8nco43p9VsbDpGW3hVy":{
+      "liquidityUsd":16232.02,
+      "priceUsd":6.115e-05,
+      "volume24h":39271.11,
+      "buys1h":44,
+      "sells1h":37,
+      "opportunityScore":56,
+      "priceChange1h":48.79,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -241,134 +226,59 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "asnKPHxzDVbiadkFFqCcfTU8h7ztvrno93AnLnPA3JY":{
-      "liquidityUsd":11584.17,
-      "priceUsd":3.299e-05,
-      "volume24h":73938.42,
-      "buys1h":77,
-      "sells1h":53,
-      "opportunityScore":64,
-      "priceChange1h":73.06,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "3y95CzYpGGszikNMC2m5ixEjAVCBcMUL4y79KzjQjjX4":{
-      "liquidityUsd":22809.18,
-      "priceUsd":7.343e-05,
-      "volume24h":2404.37,
-      "buys1h":16,
-      "sells1h":7,
-      "opportunityScore":62,
-      "priceChange1h":11.88,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "6aqaKUas5yyFB91qWNU3T4PFe2EAhiQSBNxQoqGhjyUZ":{
-      "liquidityUsd":0.0,
-      "priceUsd":1.09e-05,
-      "volume24h":15896.46,
-      "buys1h":324,
-      "sells1h":72,
-      "opportunityScore":61,
-      "priceChange1h":-0.64,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "DvPKhkBhLnDKLYZG9tjYKMGcqZq3iwi2C775uiwPQkBi":{
-      "liquidityUsd":14247.33,
-      "priceUsd":4.784e-05,
-      "volume24h":16911.93,
-      "buys1h":209,
-      "sells1h":189,
-      "opportunityScore":59,
-      "priceChange1h":26.16,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "0x0108e085c4b0e054a1f0f6ad159859d7e52d71688274d627ad31721227a9b3c7":{
-      "liquidityUsd":7091.84,
-      "priceUsd":8.965e-06,
-      "volume24h":22344.85,
-      "buys1h":21,
-      "sells1h":2,
-      "opportunityScore":58,
-      "priceChange1h":7.08,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "0xa791e5169faf703c0b63fd9552c33ec1128a773a00f5dc33a640da62a022cd35":{
-      "liquidityUsd":7213060.41,
-      "priceUsd":1645.81,
-      "volume24h":23714476.12,
-      "buys1h":504,
-      "sells1h":476,
-      "opportunityScore":57,
-      "priceChange1h":-0.06,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "9KzzPJwmvq71erUduYHMdiRMBsvo1XXMb2tUK7UjXaiM":{
-      "liquidityUsd":35370.48,
-      "priceUsd":0.0001162,
-      "volume24h":156732.44,
+    "0xc00fc48308d843cc58cf8294739a0a40dbfd3bd8485d0a9ad06a9a53c521f45c":{
+      "liquidityUsd":7345.97,
+      "priceUsd":9.442e-06,
+      "volume24h":20576.27,
       "buys1h":76,
-      "sells1h":71,
+      "sells1h":51,
       "opportunityScore":55,
-      "priceChange1h":2.46,
+      "priceChange1h":-14.08,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
+      "securityGate":"BLOCKED",
       "aboutToMove":false,
       "aboutToDrop":false
     },
     "0xbFFEc96e8f3b5058B1817c14E4380758Fada01EF":{
-      "liquidityUsd":977176.98,
-      "priceUsd":70.55,
-      "volume24h":527389.35,
-      "buys1h":44,
-      "sells1h":33,
+      "liquidityUsd":974560.89,
+      "priceUsd":70.25,
+      "volume24h":521753.38,
+      "buys1h":39,
+      "sells1h":27,
       "opportunityScore":54,
-      "priceChange1h":0.05,
+      "priceChange1h":-0.23,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
       "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "0x025a25c0B3C66C8786569E4874010393D7dfbE54":{
+      "liquidityUsd":23725.66,
+      "priceUsd":5.506e-05,
+      "volume24h":509631.29,
+      "buys1h":18,
+      "sells1h":14,
+      "opportunityScore":54,
+      "priceChange1h":-10.2,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
       "aboutToMove":false,
       "aboutToDrop":false
     },
     "0x00b9edc1583bf6ef09ff3a09f6c23ecb57fd7d0bb75625717ec81eed181e22d7":{
-      "liquidityUsd":980167.38,
-      "priceUsd":1645.64,
-      "volume24h":411859.01,
-      "buys1h":147,
-      "sells1h":112,
+      "liquidityUsd":977114.74,
+      "priceUsd":1640.067,
+      "volume24h":417498.85,
+      "buys1h":88,
+      "sells1h":67,
       "opportunityScore":54,
-      "priceChange1h":-0.11,
+      "priceChange1h":-0.32,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -376,11 +286,11 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "Gu4MUVsXUzLnrLU2njbpDSvQErFF8rSBhVsb8QLnZk7":{
-      "liquidityUsd":968987180.31,
-      "priceUsd":0.9691,
-      "volume24h":357210.13,
-      "buys1h":2,
+    "5QfzGoqPbQe57sY5ndPBAoLc38g4oVRm3Joyn6CMAgNv":{
+      "liquidityUsd":811623905.68,
+      "priceUsd":81188.97,
+      "volume24h":313035.33,
+      "buys1h":3,
       "sells1h":3,
       "opportunityScore":54,
       "priceChange1h":0.0,
@@ -391,44 +301,29 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "B4Cp45PGifVM5FAXfh6AeV8QZ3eUNQnqGBw7KuC7MHnB":{
-      "liquidityUsd":306240.69,
-      "priceUsd":0.007316,
-      "volume24h":160074.49,
-      "buys1h":54,
-      "sells1h":52,
-      "opportunityScore":52,
-      "priceChange1h":-2.52,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8":{
-      "liquidityUsd":178686.97,
-      "priceUsd":0.002742,
-      "volume24h":1142179.79,
-      "buys1h":256,
-      "sells1h":279,
-      "opportunityScore":51,
-      "priceChange1h":0.46,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "32wYdRejv68A9zJt5DdN6xwQTuw4GnYono2ytWKFGY1g":{
+    "6aqaKUas5yyFB91qWNU3T4PFe2EAhiQSBNxQoqGhjyUZ":{
       "liquidityUsd":0.0,
-      "priceUsd":3.974e-06,
-      "volume24h":41535.1,
-      "buys1h":7,
+      "priceUsd":1.227e-05,
+      "volume24h":25022.23,
+      "buys1h":17,
+      "sells1h":9,
+      "opportunityScore":50,
+      "priceChange1h":1.69,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "6zsNhQde1yJcQk1XyvayvvmempGwFJLngeq55JwKCV9a":{
+      "liquidityUsd":0.0,
+      "priceUsd":1.277e-05,
+      "volume24h":7875.01,
+      "buys1h":17,
       "sells1h":6,
-      "opportunityScore":51,
-      "priceChange1h":6.47,
+      "opportunityScore":50,
+      "priceChange1h":5.73,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -436,72 +331,72 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "HkszmWg2LBDyTBWiGkibaqUFasvf1JoB6TU9hqdhXjWz":{
-      "liquidityUsd":1397.43,
-      "priceUsd":1.336e-06,
-      "volume24h":166486.22,
-      "buys1h":4632,
-      "sells1h":2739,
-      "opportunityScore":50,
-      "priceChange1h":-95.5,
+    "G57CFXEDFWpUSMyURZZsjYCKZykXrmU6CSxFZaoJGoT7":{
+      "liquidityUsd":25028.9,
+      "priceUsd":0.0001185,
+      "volume24h":2764725.31,
+      "buys1h":8457,
+      "sells1h":6457,
+      "opportunityScore":49,
+      "priceChange1h":-11.8,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
+      "securityGate":"UNKNOWN",
       "aboutToMove":false,
-      "aboutToDrop":false
+      "aboutToDrop":true
     },
-    "8m1WjzMMSh3BuN1inq3VthXPjBvooP7XF43egcHDfvNL":{
-      "liquidityUsd":12490.2,
-      "priceUsd":2.577e-05,
-      "volume24h":144226.27,
-      "buys1h":2743,
-      "sells1h":1853,
-      "opportunityScore":50,
-      "priceChange1h":-42.31,
+    "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA":{
+      "liquidityUsd":70242.13,
+      "priceUsd":0.000248,
+      "volume24h":957976.69,
+      "buys1h":436,
+      "sells1h":455,
+      "opportunityScore":49,
+      "priceChange1h":32.07,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
+      "securityGate":"UNKNOWN",
       "aboutToMove":false,
-      "aboutToDrop":false
+      "aboutToDrop":true
     },
     "8c5nwvX245wsJRhzvZvqK4vyNeV6Si6QC7cCnM3JcABP":{
-      "liquidityUsd":1509504859.62,
+      "liquidityUsd":1509504865.62,
       "priceUsd":1.51,
-      "volume24h":351975.8,
-      "buys1h":1,
-      "sells1h":2,
-      "opportunityScore":49,
-      "priceChange1h":0.0,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "5QfzGoqPbQe57sY5ndPBAoLc38g4oVRm3Joyn6CMAgNv":{
-      "liquidityUsd":811623896.08,
-      "priceUsd":81188.97,
-      "volume24h":308436.9,
+      "volume24h":354670.81,
       "buys1h":0,
       "sells1h":0,
       "opportunityScore":49,
       "priceChange1h":0.0,
-      "riskScore":8,
+      "riskScore":null,
       "tradeSignal":"WAIT",
-      "securityStatus":"CAUTION",
+      "securityStatus":"UNKNOWN",
       "securityGate":"UNKNOWN",
       "aboutToMove":false,
       "aboutToDrop":false
     },
     "BXBkVJyyy6aKKcKSHhtpQLmvVsPH2AvV1uaX9iEcZEmP":{
-      "liquidityUsd":644885403.39,
+      "liquidityUsd":644885412.57,
       "priceUsd":64514.85,
-      "volume24h":308428.83,
+      "volume24h":313039.9,
       "buys1h":0,
       "sells1h":0,
+      "opportunityScore":49,
+      "priceChange1h":0.0,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "Gu4MUVsXUzLnrLU2njbpDSvQErFF8rSBhVsb8QLnZk7":{
+      "liquidityUsd":968987182.53,
+      "priceUsd":0.9691,
+      "volume24h":311289.97,
+      "buys1h":1,
+      "sells1h":1,
       "opportunityScore":49,
       "priceChange1h":0.0,
       "riskScore":null,
@@ -512,39 +407,9 @@
       "aboutToDrop":false
     },
     "FRA7MhMNnYDCSyAxNixBHUqmcL653UGbL2UYetbK1Jcg":{
-      "liquidityUsd":1369794752.3,
+      "liquidityUsd":1369794756.66,
       "priceUsd":1.37,
-      "volume24h":308407.76,
-      "buys1h":0,
-      "sells1h":0,
-      "opportunityScore":49,
-      "priceChange1h":0.0,
-      "riskScore":8,
-      "tradeSignal":"WAIT",
-      "securityStatus":"CAUTION",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "8JWZxNhbU4Svkz5REbUS4z6c1ZZwhcMCAfSrfxL5HBFW":{
-      "liquidityUsd":73732653.83,
-      "priceUsd":0.07461,
-      "volume24h":308407.76,
-      "buys1h":0,
-      "sells1h":0,
-      "opportunityScore":49,
-      "priceChange1h":0.0,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "EEcpJmaou3KE6PnUMmAj9JQhyysR14ZW1rQwa6efMRu9":{
-      "liquidityUsd":134031.45,
-      "priceUsd":1.33,
-      "volume24h":128736.06,
+      "volume24h":311005.66,
       "buys1h":1,
       "sells1h":1,
       "opportunityScore":49,
@@ -556,25 +421,25 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "GSQkPA4Y5caMjS3b7JSEjqYRvrSGenPh3jfrpahFKDBw":{
-      "liquidityUsd":788608.81,
-      "priceUsd":0.09616,
-      "volume24h":128736.06,
-      "buys1h":1,
-      "sells1h":1,
+    "7VxZrMUPZ2hxJWHjrXu2ePdmjFaqJ8JUusMhdpNM3eHH":{
+      "liquidityUsd":18902.89,
+      "priceUsd":7.913e-05,
+      "volume24h":161888.88,
+      "buys1h":121,
+      "sells1h":121,
       "opportunityScore":49,
-      "priceChange1h":0.0,
+      "priceChange1h":-15.16,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
+      "securityGate":"BLOCKED",
       "aboutToMove":false,
       "aboutToDrop":false
     },
     "BkaCT5b7aurmKFvj8JkUX2W7QpB87j8sjEe8sP6jH1MK":{
-      "liquidityUsd":109778743.86,
+      "liquidityUsd":109778745.58,
       "priceUsd":1.099,
-      "volume24h":106689.77,
+      "volume24h":102441.57,
       "buys1h":0,
       "sells1h":0,
       "opportunityScore":49,
@@ -586,14 +451,14 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "Gfwavbuf1GPLvVV7zYsakZe6uJE9j3G3x3PrT6eq5FC4":{
-      "liquidityUsd":1650171.75,
-      "priceUsd":1.1,
-      "volume24h":106689.49,
-      "buys1h":0,
-      "sells1h":0,
+    "4HHcEXZvCYQjSpLrGei5GpRwaZPUmNqFs6eh1BXssfsj":{
+      "liquidityUsd":42408.35,
+      "priceUsd":6.136e-05,
+      "volume24h":7078.24,
+      "buys1h":11,
+      "sells1h":9,
       "opportunityScore":49,
-      "priceChange1h":0.0,
+      "priceChange1h":3.3,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -601,13 +466,13 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "85Dczq3uuz7mVHc1azS9qWwTcUnUrB1WFyEPfk7w8jVN":{
-      "liquidityUsd":72153521.58,
-      "priceUsd":0.07235,
-      "volume24h":106689.49,
-      "buys1h":0,
-      "sells1h":0,
-      "opportunityScore":49,
+    "1NzktyZ29Yx1joZdhjaYgNoTUgNtbEm4Ah8VMjyz9vT":{
+      "liquidityUsd":99819419.05,
+      "priceUsd":1.0001,
+      "volume24h":98385.92,
+      "buys1h":1,
+      "sells1h":1,
+      "opportunityScore":48,
       "priceChange1h":0.0,
       "riskScore":null,
       "tradeSignal":"WAIT",
@@ -617,12 +482,12 @@
       "aboutToDrop":false
     },
     "8vR7FNuA2iBpFFBWwkr3e1YoWnpjgEgutEDPumbE1MsU":{
-      "liquidityUsd":776181004.21,
+      "liquidityUsd":776181007.76,
       "priceUsd":77639.92,
-      "volume24h":106688.55,
-      "buys1h":0,
-      "sells1h":0,
-      "opportunityScore":49,
+      "volume24h":98384.98,
+      "buys1h":1,
+      "sells1h":1,
+      "opportunityScore":48,
       "priceChange1h":0.0,
       "riskScore":null,
       "tradeSignal":"WAIT",
@@ -631,14 +496,14 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "TTQpjqQUjMJjF3MAvWWVURn3YrRxg2quTM":{
-      "liquidityUsd":2069639.67,
-      "priceUsd":59578.28,
-      "volume24h":105150.01,
-      "buys1h":1,
-      "sells1h":1,
-      "opportunityScore":49,
-      "priceChange1h":-0.1,
+    "9KzzPJwmvq71erUduYHMdiRMBsvo1XXMb2tUK7UjXaiM":{
+      "liquidityUsd":33668.05,
+      "priceUsd":0.0001056,
+      "volume24h":162866.74,
+      "buys1h":12,
+      "sells1h":32,
+      "opportunityScore":47,
+      "priceChange1h":1.88,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -646,14 +511,164 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "0xce6160bB594fC055c943F59De92ceE30b8c6B32c":{
-      "liquidityUsd":459150.08,
-      "priceUsd":0.05625,
-      "volume24h":81343.86,
-      "buys1h":32,
-      "sells1h":25,
-      "opportunityScore":48,
-      "priceChange1h":-0.3,
+    "B4Cp45PGifVM5FAXfh6AeV8QZ3eUNQnqGBw7KuC7MHnB":{
+      "liquidityUsd":308988.2,
+      "priceUsd":0.007446,
+      "volume24h":116071.5,
+      "buys1h":21,
+      "sells1h":24,
+      "opportunityScore":46,
+      "priceChange1h":0.9,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "0xeedfe3889e70baf086db50008476d18c72acc1db2b7c0fff409afa96d31bd48f":{
+      "liquidityUsd":3961.71,
+      "priceUsd":4.661e-06,
+      "volume24h":49415.64,
+      "buys1h":97,
+      "sells1h":94,
+      "opportunityScore":46,
+      "priceChange1h":-71.02,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "0x62Fcb3C1794FB95BD8B1A97f6Ad5D8a7e4943a1e":{
+      "liquidityUsd":827146.37,
+      "priceUsd":1641.74,
+      "volume24h":1743345.03,
+      "buys1h":160,
+      "sells1h":183,
+      "opportunityScore":44,
+      "priceChange1h":-0.28,
+      "riskScore":16,
+      "tradeSignal":"WAIT",
+      "securityStatus":"BLOCKED",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "0x868Eed6BAD4bD368cd053b766F84CC727697589A":{
+      "liquidityUsd":221667.06,
+      "priceUsd":70.22,
+      "volume24h":1701950.05,
+      "buys1h":105,
+      "sells1h":129,
+      "opportunityScore":44,
+      "priceChange1h":-0.22,
+      "riskScore":0,
+      "tradeSignal":"WAIT",
+      "securityStatus":"CAUTION",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "0x033068f6539f8e6e6b131e6b2b814e6c34a5224bc66947c47dab9dfee93b35fb-0x049d36570d4e46f48e99674bd3fcc84644ddd6b96f7c741b1562b82f9e004dc7-170141183460469235273462165868118016-1000-0x0":{
+      "liquidityUsd":1058407.52,
+      "priceUsd":1640.19,
+      "volume24h":447098.27,
+      "buys1h":15,
+      "sells1h":19,
+      "opportunityScore":44,
+      "priceChange1h":-0.33,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "EEcpJmaou3KE6PnUMmAj9JQhyysR14ZW1rQwa6efMRu9":{
+      "liquidityUsd":134033.12,
+      "priceUsd":1.33,
+      "volume24h":102441.4,
+      "buys1h":0,
+      "sells1h":0,
+      "opportunityScore":44,
+      "priceChange1h":0.0,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "9NLFujwRhgQYXkW2jUkKa1GjVtiBXaty2ad4QrysCkkE":{
+      "liquidityUsd":72435.58,
+      "priceUsd":0.0005831,
+      "volume24h":53432.82,
+      "buys1h":2022,
+      "sells1h":1897,
+      "opportunityScore":44,
+      "priceChange1h":5.94,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "B1MJhdYiP3T6UqYhoiPJ1HZA1g3YxJBVFYsNJUCB5CgD":{
+      "liquidityUsd":35930.72,
+      "priceUsd":0.0002435,
+      "volume24h":63119.34,
+      "buys1h":24,
+      "sells1h":20,
+      "opportunityScore":43,
+      "priceChange1h":-0.48,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"UNKNOWN",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "4waKFyjSRNae3bmqFRpExrj8RhZbRd3z6jA58ELw1BF8":{
+      "liquidityUsd":0.0,
+      "priceUsd":2.787e-06,
+      "volume24h":48898.42,
+      "buys1h":0,
+      "sells1h":5,
+      "opportunityScore":43,
+      "priceChange1h":-9.78,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "G8YVSk7JZvjhLFNqwmyjfBFPZvN5vgYNUarvKEXwX8H1":{
+      "liquidityUsd":0.0,
+      "priceUsd":7.862e-06,
+      "volume24h":44778.29,
+      "buys1h":5,
+      "sells1h":7,
+      "opportunityScore":43,
+      "priceChange1h":-5.42,
+      "riskScore":null,
+      "tradeSignal":"WAIT",
+      "securityStatus":"UNKNOWN",
+      "securityGate":"BLOCKED",
+      "aboutToMove":false,
+      "aboutToDrop":false
+    },
+    "TTQpjqQUjMJjF3MAvWWVURn3YrRxg2quTM":{
+      "liquidityUsd":2068591.39,
+      "priceUsd":59517.42,
+      "volume24h":40999.45,
+      "buys1h":0,
+      "sells1h":2,
+      "opportunityScore":43,
+      "priceChange1h":-0.23,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -662,13 +677,13 @@
       "aboutToDrop":false
     },
     "0xb79755cb5cef164013972d594563090186494b47319a0d2d266b357d8eab45db":{
-      "liquidityUsd":16507.76,
-      "priceUsd":3.944e-05,
-      "volume24h":50570.84,
-      "buys1h":24,
-      "sells1h":18,
-      "opportunityScore":48,
-      "priceChange1h":2.13,
+      "liquidityUsd":16314.5,
+      "priceUsd":3.757e-05,
+      "volume24h":58522.5,
+      "buys1h":2,
+      "sells1h":3,
+      "opportunityScore":41,
+      "priceChange1h":-0.41,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -676,29 +691,29 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "3VrhjGEaG6ixPT58R3G1riM7ZCGUVSZijLhktnRCz1kv":{
-      "liquidityUsd":12661.47,
-      "priceUsd":2.971e-05,
-      "volume24h":1032995.21,
-      "buys1h":206,
-      "sells1h":213,
-      "opportunityScore":46,
-      "priceChange1h":17.72,
+    "0x71f5a8F7d448E59B1ede00A19fE59e05d125E742":{
+      "liquidityUsd":881756.18,
+      "priceUsd":0.9385,
+      "volume24h":47035.74,
+      "buys1h":0,
+      "sells1h":16,
+      "opportunityScore":41,
+      "priceChange1h":-0.25,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"BLOCKED",
+      "securityGate":"UNKNOWN",
       "aboutToMove":false,
       "aboutToDrop":false
     },
     "9f6eDcAavBxbXnJXgZKNTfPt23dMKgqG9YG76CyRL4tk":{
-      "liquidityUsd":16246.06,
-      "priceUsd":0.0003744,
-      "volume24h":7005.08,
-      "buys1h":446,
-      "sells1h":228,
-      "opportunityScore":46,
-      "priceChange1h":-0.2,
+      "liquidityUsd":16099.41,
+      "priceUsd":0.0003692,
+      "volume24h":7312.71,
+      "buys1h":256,
+      "sells1h":127,
+      "opportunityScore":41,
+      "priceChange1h":-0.31,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
@@ -706,48 +721,33 @@
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "Atej7FWJKe3WMjpAse61xjSaGd2HiSttLDGf6ZrvmpkR":{
-      "liquidityUsd":32834.35,
-      "priceUsd":6.46e-05,
-      "volume24h":37834.18,
-      "buys1h":92,
-      "sells1h":52,
-      "opportunityScore":45,
-      "priceChange1h":-32.33,
+    "6HyNCD7gg31jYERKs4beijoZrp5kHFFS1xWUnoEDMjiu":{
+      "liquidityUsd":0.0,
+      "priceUsd":7.434e-06,
+      "volume24h":2594.24,
+      "buys1h":0,
+      "sells1h":1,
+      "opportunityScore":41,
+      "priceChange1h":-0.36,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
+      "securityGate":"BLOCKED",
       "aboutToMove":false,
       "aboutToDrop":false
     },
-    "0x62Fcb3C1794FB95BD8B1A97f6Ad5D8a7e4943a1e":{
-      "liquidityUsd":839756.55,
-      "priceUsd":1646.83,
-      "volume24h":1851520.16,
-      "buys1h":161,
-      "sells1h":202,
-      "opportunityScore":44,
-      "priceChange1h":-0.15,
+    "0x3a59df3bd5870dee024ca508d8f89e46e3c47fdb024fc0d8f0c5cf3e5e6ef3a9":{
+      "liquidityUsd":18092.29,
+      "priceUsd":5.82e-05,
+      "volume24h":15936.54,
+      "buys1h":10,
+      "sells1h":6,
+      "opportunityScore":40,
+      "priceChange1h":-15.72,
       "riskScore":null,
       "tradeSignal":"WAIT",
       "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
-      "aboutToMove":false,
-      "aboutToDrop":false
-    },
-    "0x868Eed6BAD4bD368cd053b766F84CC727697589A":{
-      "liquidityUsd":220304.03,
-      "priceUsd":70.51,
-      "volume24h":1770828.7,
-      "buys1h":87,
-      "sells1h":107,
-      "opportunityScore":44,
-      "priceChange1h":0.14,
-      "riskScore":null,
-      "tradeSignal":"WAIT",
-      "securityStatus":"UNKNOWN",
-      "securityGate":"UNKNOWN",
+      "securityGate":"BLOCKED",
       "aboutToMove":false,
       "aboutToDrop":false
     }
@@ -70364,109 +70364,89 @@
     "Atej7FWJKe3WMjpAse61xjSaGd2HiSttLDGf6ZrvmpkR":{
       "buy":"fomo-buy-VvESMfaKquKGNjOl6X6IU0E",
       "sell":"fomo-sell-HOn0k1vskRCGGXFfX1lCYsjq"
+    },
+    "CA2YSRWEPKT4ZYztwETe28fEoJLzTBefu1vFuQezaGDn":{
+      "buy":"fomo-buy-aFhYRvSg92Y7F3pyr9GJY",
+      "sell":"fomo-sell-499P532oMyRDpIQTc5h8eZH"
+    },
+    "Csb3UFF4D8EwyGWDZHpLBRHGwMrjhhYb8MNi6CVv9wJK":{
+      "buy":"fomo-buy-4i26W8CChg9GLh5s8dyVL28E",
+      "sell":"fomo-sell-1S1U5dxaIRxU7bJbFgu2Ujl"
+    },
+    "0x386ca4f382f12E5A97CE168b8D2be6c751dC3F79":{
+      "buy":"fomo-buy-bJxHUsBRtVhJm8iUP2yHUdBs",
+      "sell":"fomo-sell-9jcfPcvMbshNccd94DFjBVb"
+    },
+    "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9":{
+      "buy":"fomo-buy-GaR3ufWmZrOdFzFn4cO6046",
+      "sell":"fomo-sell-C51IDmOCV1l8R550AjJoP4gC"
+    },
+    "DwC1CJhoh1YLrL6KnLRXh5AvWWQZJDzsmZ54qxLuwJPy":{
+      "buy":"fomo-buy-LG6jgxwZ2cZ8XCGMaby21IO",
+      "sell":"fomo-sell-yQGyeVDJh53bgVkL6WeavHTL"
+    },
+    "0xfc4e781a29b187bc7db9a5518dd15ae3db290e80b535e6357ab1694573e03655":{
+      "buy":"fomo-buy-A77QWG6GXm3Mqa9vsmj2XMWy",
+      "sell":"fomo-sell-sPqJXqmsdxjrMfrzhpucqlV"
+    },
+    "0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e":{
+      "buy":"fomo-buy-AE6wd63mu1i82xBqRdO9wQ5M",
+      "sell":"fomo-sell-naVBKuCyoc9OVkpu4KDb7FAl"
+    },
+    "714TzV8N3ABrcsRoAZFBbPdw4Pv2JgNS72htv748nHf2":{
+      "buy":"fomo-buy-EtJwekx3bqTIAmuZDDfj5XDb",
+      "sell":"fomo-sell-7ExrCCvQhg156J4fV7Uxfkwl"
+    },
+    "GQtAXTw1PUgo9gQfvhwZvYXwR1tKufp3yVceNCuJZXDL":{
+      "buy":"fomo-buy-zjkoNNBb8yz6OpHG7HK5TwbB",
+      "sell":"fomo-sell-fKRbTGTzdm4pfWypuHOtHrE"
+    },
+    "0x6fb1cdc45056935d11a6d1e308d001a7ca4f6813544dcc40d0ecea7c3e30a31f":{
+      "buy":"fomo-buy-eOdjQCVe8ap0pqicE2mIHmEn",
+      "sell":"fomo-sell-5JHSxai2o4DnQNvD7PCNNHq"
+    },
+    "88T4NHVEEieMQ4LFxa2Juew2VcnBkzyDueFgsfrR2VLG":{
+      "buy":"fomo-buy-ImzL2ydMoFlCGhyRKQ8QSMx7",
+      "sell":"fomo-sell-0aQAa9z23AivkKu57m0ynQ"
+    },
+    "HFVPB5T7LZnSxocPrijaJwxPaws7c7VJUorWNLorGreb":{
+      "buy":"fomo-buy-h5jy5Lrf8wBm8EIZL52V4F",
+      "sell":"fomo-sell-UrzuflZjBJjDxibZYilk3HTx"
+    },
+    "Fs9Ti6uZtH2iN444n384H4ipt8nco43p9VsbDpGW3hVy":{
+      "buy":"fomo-buy-v8P3ylgcXkFp6WpYFd9fxNFV",
+      "sell":"fomo-sell-70GmQg056xW2qGjE4JnRUV58"
+    },
+    "0xc00fc48308d843cc58cf8294739a0a40dbfd3bd8485d0a9ad06a9a53c521f45c":{
+      "buy":"fomo-buy-rgniYh33qMVbx9ZN81wgTrHj",
+      "sell":"fomo-sell-WV3bAu4qWcFFp3woyCN0rW"
+    },
+    "0x025a25c0B3C66C8786569E4874010393D7dfbE54":{
+      "buy":"fomo-buy-jWgHoMtG8ltYMSNxanBMGIBj",
+      "sell":"fomo-sell-7OqHtqi7sRHfTzqh5CQd18"
+    },
+    "7VxZrMUPZ2hxJWHjrXu2ePdmjFaqJ8JUusMhdpNM3eHH":{
+      "buy":"fomo-buy-DLGGZNwLZADaRwSkbjWr1mWq",
+      "sell":"fomo-sell-tGsXaM9nUT6rt2mdqp2nEuy6"
+    },
+    "4HHcEXZvCYQjSpLrGei5GpRwaZPUmNqFs6eh1BXssfsj":{
+      "buy":"fomo-buy-03j0hH052p0AyRLyjxSRX6",
+      "sell":"fomo-sell-cQ1oWBUxdvkocMCgsitrHhU"
+    },
+    "0xeedfe3889e70baf086db50008476d18c72acc1db2b7c0fff409afa96d31bd48f":{
+      "buy":"fomo-buy-HESh4mk49Wlt2tuTeuoybbXH",
+      "sell":"fomo-sell-SVFkJJM02FCq6opBP6AoccO"
+    },
+    "4waKFyjSRNae3bmqFRpExrj8RhZbRd3z6jA58ELw1BF8":{
+      "buy":"fomo-buy-HwR9WX5w6gLuNAsIZtxsdpMY",
+      "sell":"fomo-sell-YAiF2aHQ0jNpdB817fEV4H4"
+    },
+    "6HyNCD7gg31jYERKs4beijoZrp5kHFFS1xWUnoEDMjiu":{
+      "buy":"fomo-buy-zQ2ItW8NupdnwGOSrXUmJ3O",
+      "sell":"fomo-sell-cL7lDD201PAXOEG3jbbHsO"
     }
   },
   "knownTokens":{
-    "ethereum:0xd760D2B25280Ad8DC05fb8233149833A8156a328":{
-      "firstSeenAt":"2026-10-17T17:53:26.034351+00:00",
-      "name":"MISOGI",
-      "symbol":"MISOGI"
-    },
-    "solana:FSkyjfqB26u6c2GSgpACrjbxp9yQAR8rutxprVNppump":{
-      "firstSeenAt":"2026-10-17T17:53:26.034351+00:00",
-      "name":":3",
-      "symbol":":3"
-    },
-    "solana:Dmwjp83r9TrnRRiHkH79DVsScLEyJ7Ss6dngvrbrpump":{
-      "firstSeenAt":"2026-10-17T17:53:26.034351+00:00",
-      "name":"FLOOR",
-      "symbol":"FLOOR"
-    },
-    "solana:4wewxGEdjjTQGWHF8Gyx57xVkK9rThTVYJaz266Hpump":{
-      "firstSeenAt":"2026-10-17T17:53:26.034351+00:00",
-      "name":"Artemi Tech",
-      "symbol":"ARTEMI"
-    },
-    "robinhood:0xa5B7F43210C7f4FD8d1F0Ca6AB570c06b2b9384b":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"Gear Gecko",
-      "symbol":"GRGKO"
-    },
-    "solana:HqmFi85adLD8BQA7en1HfajdAfzVFps5REgQaYuw6Ax8":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"Weft Finance",
-      "symbol":"WEFT"
-    },
-    "solana:4xrX186AZGVTUv3PFZHJRd3fhtWjFh91ra8Xvtzpump":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"PUMPBLAST",
-      "symbol":"BLAST"
-    },
-    "solana:FP37SXEMALttunPCWBkPbh8iromJVT1T8bTn73Wupump":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"CommScope",
-      "symbol":"COMMS"
-    },
-    "solana:95xHYwN8o3cvSPJNpE3vMEnLF9zhCiUdJbPwAa8Dpump":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"The Stoic Lion",
-      "symbol":"LION"
-    },
-    "solana:7GBqPWBG45RSV1RUH6kyCRAs72YiKb45kgHPHG9Vpump":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"bob",
-      "symbol":"bob"
-    },
-    "solana:33NtommmfsvcNEAmSFpcesNAa6JkPC3H2B2nYPdYpump":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"Benny",
-      "symbol":"Benny"
-    },
-    "solana:FQ47SAH4xuRJArffifAbqZSX1kq3ewE3GxnLuGYypump":{
-      "firstSeenAt":"2026-10-17T18:11:09.299869+00:00",
-      "name":"PoUT-Network",
-      "symbol":"PoUT"
-    },
-    "robinhood:0x553279a97f29c8a9Ce3Ddd27228a2507c65f5193":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"Fire Breathing Kitten",
-      "symbol":"FireKitten"
-    },
-    "solana:BbSfcTNcLcsKPCKZjt7PisruPQVcUoR4PyUH9RFjEapz":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"Catnomics",
-      "symbol":"Catnomics"
-    },
-    "solana:FFUKuupYNuXvtt1YGDe95UYe2aqaE9cB3R9QBh2apump":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"Le Elon",
-      "symbol":"ELON"
-    },
-    "solana:KH2Egne6A1AcgYGympGfkUVGtKueyDbMykiQTg5pump":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"Worm@",
-      "symbol":"WORMAT"
-    },
-    "solana:Z3bNCYdr4oaRHuyVbUFrcNfkiYKRpA7wW96WfZfpump":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"bounds",
-      "symbol":"bounds"
-    },
-    "solana:BLxKyrthQm9YZzvFS2Pk5ZUs8tx5TSiMz27cP1z4pump":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"anon",
-      "symbol":"anon"
-    },
-    "solana:BG35ZgNeSoSw36cQv58kMahU82wfYwzeNYoRNiwMVent":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"Ventrion Protocol",
-      "symbol":"Ventrion"
-    },
-    "solana:2oXX2BfHahoWkd1iPgpZ8URh7D1iYRkdGr4YqN9cpump":{
-      "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
-      "name":"Interim",
-      "symbol":"Interim"
-    },
     "solana:H3BuaoYUvYf7QCehYrwF1CJ2JmUdUMFykinDoExPpump":{
       "firstSeenAt":"2026-10-17T18:42:00.540217+00:00",
       "name":"Cat Wif Glock",
@@ -95366,6 +95346,106 @@
       "firstSeenAt":"2026-11-28T20:01:01.188484+00:00",
       "name":"MoonGirl",
       "symbol":"MoonGirl"
+    },
+    "solana:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"super intelligence satellites",
+      "symbol":"SIS"
+    },
+    "solana:F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"BTCButtCoin",
+      "symbol":"BTCButt"
+    },
+    "bsc:0x8Ed65965ea1993f543478aBb0CCef4267C29D8cF":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Binance AI",
+      "symbol":"BIBI"
+    },
+    "solana:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Fortnite 2",
+      "symbol":"Fortnite2"
+    },
+    "solana:Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Faucet",
+      "symbol":"FAUCET"
+    },
+    "elysium:0x04ccb03B85AA1ce16567DCd7c829DaeD4571DD4E":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"ADL Protocol",
+      "symbol":"ADL"
+    },
+    "elysium:0x49c08C6Bb912f512A467a2973FB93Cb2c91436dE":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Iceberg",
+      "symbol":"ICE"
+    },
+    "solana:38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"KarenBench.com",
+      "symbol":"KarenBench"
+    },
+    "solana:DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"The Halo Effect",
+      "symbol":"HALO"
+    },
+    "elysium:0x957a0cB2D70BF6aC92460746Bf5068B1F93c7B8D":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Prinet",
+      "symbol":"PRINET"
+    },
+    "solana:viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Vicewire",
+      "symbol":"Vicewire"
+    },
+    "solana:6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Retarded Bitcoin",
+      "symbol":"BITGOIN"
+    },
+    "solana:GdT415G2bF9gemWNeYYMua6gy8RwyGcfGSsP7dxmpump":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Mateo O Algo",
+      "symbol":"OAlgo"
+    },
+    "elysium:0xc7D44017BB55Bc5cB7F73DE68FAc781244A4439c":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"JellySwarm",
+      "symbol":"JELLY"
+    },
+    "bsc:0x9577AACCd6E3FcA9a32cF6Bfbbed9D6Ac60b7777":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Binance Bibi",
+      "symbol":"Bibi"
+    },
+    "solana:fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"NEW WORLD ORDER",
+      "symbol":"NWO"
+    },
+    "solana:FZxHLUGiGchY5uvvoeqh1EKiXTrGdN67WUBhUc1fLoat":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Pussycoin",
+      "symbol":"PUSSY"
+    },
+    "elysium:0xd136f532DF4C8868eB94421926476605c17d9dF8":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Elysion",
+      "symbol":"ELYSION"
+    },
+    "solana:1ykdR9Qcv6Mrq8wgrWDx8QDfQFTh2SRAgYqxXZ9qcd":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"Barter",
+      "symbol":"BARTER"
+    },
+    "solana:CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump":{
+      "firstSeenAt":"2026-11-29T01:11:26.647314+00:00",
+      "name":"giANT",
+      "symbol":"GIANT"
     }
   },
   "securityCache":{
@@ -99522,7 +99602,7 @@
       }
     },
     "bsc:0x2170Ed0880ac9A755fd29B2688956BD959F933F8":{
-      "checkedAt":1795836387.4274561,
+      "checkedAt":1795914686.2769656,
       "result":{
         "status":"BLOCKED",
         "verified":true,
@@ -99542,7 +99622,7 @@
           "buy_tax":"0",
           "is_blacklisted":"0",
           "slippage_modifiable":"0",
-          "holder_count":"2553358",
+          "holder_count":"2553918",
           "top_holder_percent":0.1937568752675183
         }
       }
@@ -100923,7 +101003,7 @@
       }
     },
     "starknet:0x049d36570d4e46f48e99674bd3fcc84644ddd6b96f7c741b1562b82f9e004dc7":{
-      "checkedAt":1795500329.52947,
+      "checkedAt":1795914686.2092547,
       "result":{
         "status":"UNKNOWN",
         "verified":false,
@@ -102209,7 +102289,7 @@
       }
     },
     "base:0x311935Cd80B76769bF2ecC9D8Ab7635b2139cf82":{
-      "checkedAt":1795500330.0141003,
+      "checkedAt":1795914686.2776806,
       "result":{
         "status":"CAUTION",
         "verified":true,
@@ -102217,7 +102297,7 @@
         "risk":0,
         "reasons":[
           "closed source",
-          "top holder 66%"
+          "top holder 64%"
         ],
         "source":"GoPlus",
         "raw":{
@@ -102228,8 +102308,8 @@
           "buy_tax":"0",
           "is_blacklisted":"0",
           "slippage_modifiable":"0",
-          "holder_count":"31880",
-          "top_holder_percent":0.6610883914940633
+          "holder_count":"31980",
+          "top_holder_percent":0.6447504165392411
         }
       }
     },
@@ -231268,7 +231348,7 @@
       }
     },
     "solana:iuLKBM29okJbq5cZ7v2NCAb4qigjchLbTvY2aSxC3Kq":{
-      "checkedAt":1795896061.0836782,
+      "checkedAt":1795914686.6324663,
       "result":{
         "status":"UNKNOWN",
         "verified":false,
@@ -308485,7 +308565,7 @@
       }
     },
     "solana:EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump":{
-      "checkedAt":1795836387.2421832,
+      "checkedAt":1795914686.646483,
       "result":{
         "status":"UNKNOWN",
         "verified":false,
@@ -314451,6 +314531,169 @@
         ],
         "source":"GoPlus"
       }
+    },
+    "elysium:0xd136f532DF4C8868eB94421926476605c17d9dF8":{
+      "checkedAt":1795914685.7683775,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "Unsupported security chain: elysium"
+        ],
+        "source":"GoPlus"
+      }
+    },
+    "elysium:0x49c08C6Bb912f512A467a2973FB93Cb2c91436dE":{
+      "checkedAt":1795914685.7683852,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "Unsupported security chain: elysium"
+        ],
+        "source":"GoPlus"
+      }
+    },
+    "elysium:0x04ccb03B85AA1ce16567DCd7c829DaeD4571DD4E":{
+      "checkedAt":1795914685.7683902,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "Unsupported security chain: elysium"
+        ],
+        "source":"GoPlus"
+      }
+    },
+    "solana:Fkr3YZRNvFxvyrJAdLotjkhPDrx6Jtptvp8k347y2nab":{
+      "checkedAt":1795914686.2092462,
+      "result":{
+        "status":"VERIFIED",
+        "verified":true,
+        "blocked":false,
+        "risk":0,
+        "reasons":[
+          "No configured hard security blockers detected"
+        ],
+        "source":"GoPlus",
+        "raw":{
+          "is_open_source":null,
+          "is_honeypot":null,
+          "is_mintable":null,
+          "sell_tax":null,
+          "buy_tax":null,
+          "is_blacklisted":null,
+          "slippage_modifiable":null,
+          "holder_count":null,
+          "top_holder_percent":0
+        }
+      }
+    },
+    "solana:ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump":{
+      "checkedAt":1795914686.2118719,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "GoPlus API error 4029: too many requests"
+        ],
+        "source":"GoPlus"
+      }
+    },
+    "solana:F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump":{
+      "checkedAt":1795914686.2118804,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "GoPlus API error 4029: too many requests"
+        ],
+        "source":"GoPlus"
+      }
+    },
+    "solana:38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump":{
+      "checkedAt":1795914686.2136202,
+      "result":{
+        "status":"VERIFIED",
+        "verified":true,
+        "blocked":false,
+        "risk":0,
+        "reasons":[
+          "No configured hard security blockers detected"
+        ],
+        "source":"GoPlus",
+        "raw":{
+          "is_open_source":null,
+          "is_honeypot":null,
+          "is_mintable":null,
+          "sell_tax":null,
+          "buy_tax":null,
+          "is_blacklisted":null,
+          "slippage_modifiable":null,
+          "holder_count":null,
+          "top_holder_percent":0
+        }
+      }
+    },
+    "solana:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw":{
+      "checkedAt":1795914686.3772116,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "GoPlus API error 4029: too many requests"
+        ],
+        "source":"GoPlus"
+      }
+    },
+    "bsc:0x8Ed65965ea1993f543478aBb0CCef4267C29D8cF":{
+      "checkedAt":1795914686.405446,
+      "result":{
+        "status":"CAUTION",
+        "verified":true,
+        "blocked":false,
+        "risk":8,
+        "reasons":[
+          "closed source"
+        ],
+        "source":"GoPlus",
+        "raw":{
+          "is_open_source":"1",
+          "is_honeypot":"0",
+          "is_mintable":"0",
+          "sell_tax":"0",
+          "buy_tax":"0",
+          "is_blacklisted":"0",
+          "slippage_modifiable":"0",
+          "holder_count":"1206",
+          "top_holder_percent":0.0075536660131506
+        }
+      }
+    },
+    "solana:6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump":{
+      "checkedAt":1795914686.644681,
+      "result":{
+        "status":"UNKNOWN",
+        "verified":false,
+        "blocked":false,
+        "risk":null,
+        "reasons":[
+          "GoPlus API error 4029: too many requests"
+        ],
+        "source":"GoPlus"
+      }
     }
   },
   "new99Alerted":{
@@ -315531,5 +315774,5 @@
       "at":"2026-11-23T01:59:59.537666+00:00"
     }
   },
-  "securityCursor":35
+  "securityCursor":40
 }
